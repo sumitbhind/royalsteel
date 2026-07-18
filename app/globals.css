@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Brand design tokens — keep every red/navy in the site tied to these two
+   values so a future rebrand is a one-line change instead of a find/replace. */
+@theme {
+  --color-brand-red: #d01020;
+  --color-brand-red-dark: #a60d1a;
+  --color-brand-navy: #0b2f6b;
+  --color-brand-navy-dark: #081f47;
+}
+
+/* Used with a React `key` change to fade+lift in freshly swapped content
+   (hero slides, category tab panels) instead of a jarring instant swap. */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 350ms ease-out;
+}
